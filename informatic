@@ -1,15 +1,14 @@
-area = float(input())
-thickness_cm = float(input())
-rate = float(input())
-guns = float(input())
-window = float(input())
+fuel = float(input())
+first_lap = float(input())
+increment = float(input())
 
-volume = area * (thickness_cm / 100)
-total_rate = rate * guns
-time = round(volume / total_rate, 1)
+total = 0.0
+laps = 0
+consume = first_lap
 
-print(f"Время работы: {time} ч")
-if time <= window:
-    print("Успеваем")
-else:
-    print("Не успеваем")
+while total + consume <= fuel:
+    total += consume
+    laps += 1
+    consume += increment
+
+print(f"Полных кругов: {laps}")
