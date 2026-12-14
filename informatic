@@ -6,9 +6,9 @@ window = float(input())
 
 volume = area * (thickness_cm / 100)
 total_rate = rate * guns
-time = volume / total_rate
+time = round(volume / total_rate, 1)
 
-print(f"Время работы: {round(time, 1)} ч")
+print(f"Время работы: {time} ч")
 if time <= window:
     print("Успеваем")
 else:
