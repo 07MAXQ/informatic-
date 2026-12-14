@@ -1,0 +1,15 @@
+area = float(input())
+thickness_cm = float(input())
+rate = float(input())
+guns = float(input())
+window = float(input())
+
+volume = area * (thickness_cm / 100)
+total_rate = rate * guns
+time = volume / total_rate
+
+print(f"Время работы: {round(time, 1)} ч")
+if time <= window:
+    print("Успеваем")
+else:
+    print("Не успеваем")
